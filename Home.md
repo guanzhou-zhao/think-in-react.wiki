@@ -32,3 +32,4 @@ We've got a UI Mock and we are going to design a React app. When designing and i
 * Add an instance property `this.state = {filterText: '', inStockOnly: false}` to the common owner component.
 * Note that we've build a one-way data flow down the component hierarchy.
 
+## 5. Add inverse data flow.
